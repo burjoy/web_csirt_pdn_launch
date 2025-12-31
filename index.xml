@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PDN-CISRT</title>
+    <link>https://cisrtpdn.layanan.go.id/</link>
+    <description>Recent content on PDN-CISRT</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 22 Jan 2025 14:12:34 +0700</lastBuildDate>
+    <atom:link href="https://cisrtpdn.layanan.go.id/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Kontak</title>
+      <link>https://cisrtpdn.layanan.go.id/contact/</link>
+      <pubDate>Wed, 22 Jan 2025 14:12:34 +0700</pubDate>
+      <guid>https://cisrtpdn.layanan.go.id/contact/</guid>
+      <description>Hubungi Kami Email: pdn-csirt@kominfo.go.id Telepon: +62-21-1234567 Alamat: Kementerian Komunikasi dan Digital, Jakarta Selatan </description>
+    </item>
+    <item>
+      <title>Layanan PND-CISRT</title>
+      <link>https://cisrtpdn.layanan.go.id/layanan/</link>
+      <pubDate>Wed, 22 Jan 2025 14:12:34 +0700</pubDate>
+      <guid>https://cisrtpdn.layanan.go.id/layanan/</guid>
+      <description>Layanan Reaktif Peringatan dini (alerts and warnings) Penanganan insiden siber Penanganan kerawanan dan artefak Layanan Proaktif Pemantauan potensi ancaman Pendeteksian serangan Manajemen Kualitas Keamanan Analisis risiko Edukasi dan pelatihan </description>
+    </item>
+    <item>
+      <title>Organisasi</title>
+      <link>https://cisrtpdn.layanan.go.id/organization/</link>
+      <pubDate>Wed, 22 Jan 2025 14:12:34 +0700</pubDate>
+      <guid>https://cisrtpdn.layanan.go.id/organization/</guid>
+      <description>Struktur Organisasi PDN-CSIRT Ketua Nama: Ex-Officio Direktur Layanan Aplikasi Informatika Pemerintahan Tugas: Memimpin pelaksanaan operasional Tim PDN-CSIRT Menugaskan personel Membina, mengendalikan, dan mengevaluasi kegiatan tim Unit Sekretariat Tugas: Administrasi dan perencanaan organisasi Evaluasi dokumen kebijakan dan prosedur keamanan Pengelolaan dokumentasi organisasi Narahubung Tugas: Menerima dan menyampaikan informasi untuk dan dari Tim PDN-CSIRT Menjaga kerahasiaan data Unit Keamanan Siber a. Unit Monitoring dan Aksi Tugas: Monitoring jaringan dan sistem Penanggulangan insiden b.</description>
+    </item>
+    <item>
+      <title>Visi dan Misi</title>
+      <link>https://cisrtpdn.layanan.go.id/visi/</link>
+      <pubDate>Wed, 22 Jan 2025 14:12:34 +0700</pubDate>
+      <guid>https://cisrtpdn.layanan.go.id/visi/</guid>
+      <description>Visi Mewujudkan layanan infrastruktur dan sistem elektronik pada Pusat Data Nasional (PDN) yang aman, andal, dan bertanggung jawab.&#xA;Misi Memastikan keamanan data dan informasi. Menerapkan standar teknis dan prosedur keamanan SPBE. Melakukan edukasi dan pembinaan untuk meningkatkan kesadaran keamanan siber. </description>
+    </item>
+  </channel>
+</rss>
